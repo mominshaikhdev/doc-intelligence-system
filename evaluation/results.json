@@ -1,0 +1,176 @@
+{
+  "total_documents": 16,
+  "valid_documents": 14,
+  "corrupted_documents": 2,
+  "document_success_rate_pct": 100.0,
+  "overall_failure_rate_pct": 12.5,
+  "corrupted_graceful_handling_pct": 100.0,
+  "overall_field_accuracy_pct": 99.34,
+  "field_accuracy_pct": {
+    "invoice_number": 100.0,
+    "invoice_date": 100.0,
+    "supplier_name": 94.74,
+    "customer_name": 100.0,
+    "subtotal": 100.0,
+    "tax": 100.0,
+    "total": 100.0,
+    "currency": 100.0
+  },
+  "validation_recall_pct": 100.0,
+  "latency_ms": {
+    "mean": 830.19,
+    "median": 14.23,
+    "p95": 3369.17,
+    "by_category_mean": {
+      "digital_pdf": 13.12,
+      "multipage_pdf": 14.93,
+      "clean_image_ocr": 2388.04,
+      "degraded_image_ocr": 2178.03,
+      "excel_xlsx": 13.53,
+      "csv": 4.94,
+      "validation_flawed_pdf": 3.58
+    }
+  },
+  "documents": [
+    {
+      "file": "INV-2026-001.pdf",
+      "category": "digital_pdf",
+      "status": "completed",
+      "records_extracted": 1,
+      "records_expected": 1,
+      "field_accuracy": 100.0,
+      "ms": 33.07
+    },
+    {
+      "file": "INV-2026-002.pdf",
+      "category": "digital_pdf",
+      "status": "completed",
+      "records_extracted": 1,
+      "records_expected": 1,
+      "field_accuracy": 100.0,
+      "ms": 8.81
+    },
+    {
+      "file": "INV-2026-003.pdf",
+      "category": "digital_pdf",
+      "status": "completed",
+      "records_extracted": 1,
+      "records_expected": 1,
+      "field_accuracy": 100.0,
+      "ms": 7.41
+    },
+    {
+      "file": "INV-2026-004.pdf",
+      "category": "digital_pdf",
+      "status": "completed",
+      "records_extracted": 1,
+      "records_expected": 1,
+      "field_accuracy": 100.0,
+      "ms": 8.81
+    },
+    {
+      "file": "INV-2026-005.pdf",
+      "category": "digital_pdf",
+      "status": "completed",
+      "records_extracted": 1,
+      "records_expected": 1,
+      "field_accuracy": 100.0,
+      "ms": 7.48
+    },
+    {
+      "file": "multipage_batch.pdf",
+      "category": "multipage_pdf",
+      "status": "completed",
+      "records_extracted": 5,
+      "records_expected": 5,
+      "field_accuracy": 100.0,
+      "ms": 14.93
+    },
+    {
+      "file": "scan_clean_1.png",
+      "category": "clean_image_ocr",
+      "status": "completed",
+      "records_extracted": 1,
+      "records_expected": 1,
+      "field_accuracy": 100.0,
+      "ms": 3369.17
+    },
+    {
+      "file": "scan_clean_2.jpg",
+      "category": "clean_image_ocr",
+      "status": "completed",
+      "records_extracted": 1,
+      "records_expected": 1,
+      "field_accuracy": 87.5,
+      "ms": 1818.19
+    },
+    {
+      "file": "scan_clean_3.tiff",
+      "category": "clean_image_ocr",
+      "status": "completed",
+      "records_extracted": 1,
+      "records_expected": 1,
+      "field_accuracy": 100.0,
+      "ms": 1976.75
+    },
+    {
+      "file": "scan_noisy_1.jpg",
+      "category": "degraded_image_ocr",
+      "status": "completed",
+      "records_extracted": 1,
+      "records_expected": 1,
+      "field_accuracy": 100.0,
+      "ms": 2312.34
+    },
+    {
+      "file": "scan_noisy_2.png",
+      "category": "degraded_image_ocr",
+      "status": "completed",
+      "records_extracted": 1,
+      "records_expected": 1,
+      "field_accuracy": 100.0,
+      "ms": 2043.71
+    },
+    {
+      "file": "q2_invoices.xlsx",
+      "category": "excel_xlsx",
+      "status": "completed",
+      "records_extracted": 2,
+      "records_expected": 2,
+      "field_accuracy": 100.0,
+      "ms": 13.53
+    },
+    {
+      "file": "export.csv",
+      "category": "csv",
+      "status": "completed",
+      "records_extracted": 1,
+      "records_expected": 1,
+      "field_accuracy": 100.0,
+      "ms": 4.94
+    },
+    {
+      "file": "flawed_math.pdf",
+      "category": "validation_flawed_pdf",
+      "status": "needs_review",
+      "records_extracted": 1,
+      "records_expected": 1,
+      "field_accuracy": 100.0,
+      "ms": 3.58
+    },
+    {
+      "file": "corrupted_doc.pdf",
+      "category": "corrupted",
+      "status": "failed_gracefully",
+      "error": "Corrupted or unreadable PDF file: Failed to open file 'C:\\\\Users\\\\MOMIN\\\\Desktop\\\\doc-intelligence-system\\\\evaluation\\\\dataset\\\\corrupted_doc.pdf' as type pdf.",
+      "ms": 0.81
+    },
+    {
+      "file": "corrupted_img.png",
+      "category": "corrupted",
+      "status": "failed_gracefully",
+      "error": "Corrupted or invalid image file: Truncated File Read",
+      "ms": 0.78
+    }
+  ]
+}

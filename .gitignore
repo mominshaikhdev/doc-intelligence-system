@@ -1,0 +1,50 @@
+# Environment & secrets (keep .env.example)
+.env
+.env.*
+!.env.example
+
+# Vercel
+.vercel
+
+# Next.js & pnpm frontend
+node_modules/
+.next/
+out/
+.pnpm-store/
+next-env.d.ts
+*.tsbuildinfo
+npm-debug.log*
+pnpm-debug.log*
+yarn-error.log*
+
+# Python & FastAPI backend
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Runtime data, uploads & generated benchmark files
+data/
+uploads/
+backend/data/
+backend/uploads/
+evaluation/dataset/
+!evaluation/results.json
+*.db
+*.sqlite3
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.log
